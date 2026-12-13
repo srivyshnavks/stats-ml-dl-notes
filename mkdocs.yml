@@ -3,6 +3,7 @@ site_description: Interview-ready study notes on statistics, probability, machin
 
 theme:
   name: material
+  variant: classic
   palette:
     - scheme: slate
       toggle:
