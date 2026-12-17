@@ -210,6 +210,8 @@ $$
 
 ## 3. Shape: Skewness and Kurtosis
 
+![Skewness and kurtosis — asymmetry and tail heaviness](../images/skewness-and-kurtosis.png)
+
 ### 3.1 Skewness
 
 Skewness measures the **asymmetry** of a distribution.
