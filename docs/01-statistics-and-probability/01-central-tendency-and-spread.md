@@ -351,7 +351,7 @@ Scores on a test with $\mu = 70$, $\sigma = 10$.
 ### 6.3 Interview traps to remember
 
 - **Mean vs. median** on skewed data (salaries, latency, income) — always report the median.
-- **Why $(n-1)$** in sample variance — Bessel's correction and degrees of freedom.
+- **Why $(n-1)$** in sample variance — Bessel's correction. Using $\bar{x}$ instead of the unknown true mean $\mu$ shrinks the deviations, because $\bar{x}$ is the very point that minimizes squared distance to the data — so $\sum (x_i - \bar{x})^2$ understates the true spread. Dividing by $n-1$ (not $n$) restores the one degree of freedom spent estimating the mean and makes $s^2$ an unbiased estimator of $\sigma^2$.
 - **Why squared deviations** — differentiability, additivity, efficiency ($L_2$ over $L_1$).
 - **$1.5 \times$ IQR** — a convention that flags ~0.7% per tail under normality.
 - **IQR vs. Z-score** — Z-score assumes near-normality; Tukey fences do not.
