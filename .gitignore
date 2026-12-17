@@ -3,3 +3,6 @@ site/
 
 # Python caches
 __pycache__/
+
+# macOS
+.DS_Store
