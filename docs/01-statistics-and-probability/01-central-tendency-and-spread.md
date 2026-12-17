@@ -352,7 +352,7 @@ Scores on a test with $\mu = 70$, $\sigma = 10$.
 
 - **Mean vs. median** on skewed data (salaries, latency, income) — always report the median.
 - **Why $(n-1)$** in sample variance — Bessel's correction. Using $\bar{x}$ instead of the unknown true mean $\mu$ shrinks the deviations, because $\bar{x}$ is the very point that minimizes squared distance to the data — so $\sum (x_i - \bar{x})^2$ understates the true spread. Dividing by $n-1$ (not $n$) restores the one degree of freedom spent estimating the mean and makes $s^2$ an unbiased estimator of $\sigma^2$.
-- **Why squared deviations** — differentiability, additivity, efficiency ($L_2$ over $L_1$).
+- **Why squared deviations** — differentiability, additivity, efficiency ($L_2$ over $L_1$). Squaring gives a smooth, everywhere-differentiable loss, so minimizing $\sum (x_i - c)^2$ has a unique closed-form answer (the mean); $|x|$ has a kink at zero, so its minimizer (the median) can be non-unique and needs sorting. More fundamentally, variances of independent variables add cleanly — $\text{Var}(X+Y)=\text{Var}(X)+\text{Var}(Y)$ — the composition law the CLT and inference rely on, and (under normality) the mean/SD are the most efficient estimators.
 - **$1.5 \times$ IQR** — a convention that flags ~0.7% per tail under normality.
 - **IQR vs. Z-score** — Z-score assumes near-normality; Tukey fences do not.
 - **Mean > median ⇒ right skew** — a one-line skewness diagnostic.
