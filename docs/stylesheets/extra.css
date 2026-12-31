@@ -1,0 +1,5 @@
+/* Hide the site-name header at the top of the left sidebar nav.
+   The home page link right below it already shows the same name. */
+.md-nav--primary > .md-nav__title {
+  display: none;
+}
