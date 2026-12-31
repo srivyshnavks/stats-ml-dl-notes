@@ -1,3 +1,5 @@
+<div class="px-kicker">// statistics · probability · ml · dl</div>
+
 # Stats · ML · DL Notes
 
 Interview-ready study notes on statistics, probability, machine learning, and deep learning.
